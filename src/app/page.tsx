@@ -462,6 +462,17 @@ export default function Home() {
           <div className="mt-14 flex w-full flex-col items-center justify-between gap-4 border-t border-cream/10 pt-8 text-sm text-cream/50 sm:flex-row">
             <p>© Portugal Golf Society · Est. 2026</p>
             <p>
+              Live scoring by{" "}
+              <a
+                href="https://www.flagstick.live"
+                target="_blank"
+                rel="noopener"
+                className="font-bold text-cream/80 underline decoration-cream/30 underline-offset-4 transition hover:text-cream hover:decoration-coral"
+              >
+                Flagstick
+              </a>
+            </p>
+            <p>
               <span className="font-bold text-cream/80">Based in</span> Lisbon, Portugal
             </p>
           </div>
